@@ -1,0 +1,79 @@
+=== test-settings-source ===
+running 1 test
+test settings_spec::tests::every_settings_text_has_a_turkish_source_and_its_english ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1675 filtered out; finished in 1.16s
+=== test-themes_market ===
+running 9 tests
+test themes_market::tests::a_generated_zed_description_is_translated_once_without_changing_the_author ... ok
+test themes_market::tests::a_theme_description_uses_the_active_locale_and_falls_back_to_english ... ok
+test themes_market::tests::a_theme_is_installed_only_when_its_sha256_is_right_and_removed_whole ... ok
+test themes_market::tests::all_generated_zed_catalog_entries_keep_their_author_when_translated ... ok
+test themes_market::tests::every_community_theme_has_its_licence_and_source_next_to_it ... ok
+test themes_market::tests::every_listed_theme_is_in_the_repository_with_its_sha256 ... ok
+test themes_market::tests::the_generated_zed_template_has_turkish_source_and_english_fallback ... ok
+test themes_market::tests::theme_download_distinguishes_a_cancel_from_an_oversized_file ... ok
+test themes_market::tests::who_made_a_theme_defaults_to_rustyfiles ... ok
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 1667 filtered out; finished in 0.48s
+=== test-addons ===
+running 32 tests
+test addons::tests::a_download_that_breaks_off_goes_on_from_where_it_stopped ... ok
+test addons::tests::a_download_that_brings_nothing_is_given_up ... ok
+test addons::tests::a_download_whose_request_runs_out_of_time_goes_on_too ... ok
+test addons::tests::a_failed_extension_replacement_restores_the_previous_folder ... ok
+test addons::tests::a_list_is_read_and_the_machines_file_is_picked ... ok
+test addons::tests::a_part_of_a_file_is_taken_only_where_it_was_asked_for ... ok
+test addons::tests::a_previous_interrupted_extension_replacement_is_recovered_before_updating ... ok
+test addons::tests::a_server_that_always_starts_again_does_not_keep_the_download_going_for_ever ... ok
+test addons::tests::a_start_entry_follows_the_add_on_and_leaves_other_shortcuts_alone ... FAILED
+test addons::tests::a_start_menu_entry_names_each_windowed_add_on_once ... ok
+test addons::tests::add_ons_live_beside_the_app_folder_and_a_test_copy_keeps_its_own ... ok
+test addons::tests::add_ons_move_out_whole_and_the_extension_stays ... ok
+test addons::tests::an_addons_systems_come_from_the_names_of_its_files ... ok
+test addons::tests::an_install_checks_the_sha256_and_switches_only_when_it_is_right ... ok
+test addons::tests::an_unavailable_build_keeps_the_name_verbatim ... ok
+test addons::tests::any_folder_with_its_installed_file_counts_as_an_installed_add_on ... ok
+test addons::tests::experimental_is_read_and_off_by_default ... ok
+test addons::tests::extension_replacement_refuses_to_overwrite_an_existing_backup ... ok
+test addons::tests::failed_extension_restore_keeps_both_errors_and_the_path ... ok
+test addons::tests::hyperdrive_takes_both_its_own_and_the_upstream_zip_layout ... ok
+test addons::tests::localized_addon_texts_match_language_and_fall_back_to_english ... ok
+test addons::tests::only_a_github_repository_address_is_asked_for_numbers ... ok
+test addons::tests::only_plain_versions_become_folder_names ... ok
+test addons::tests::stars_and_downloads_are_read_from_githubs_answers ... ok
+test addons::tests::the_addons_agent_builds_with_platform_certificates ... ok
+test addons::tests::the_extension_is_unpacked_into_a_folder_that_stays ... ok
+test addons::tests::the_list_can_describe_an_add_on_and_an_older_list_still_reads ... ok
+test addons::tests::the_list_may_name_an_extension_and_an_older_list_has_none ... ok
+test addons::tests::the_real_list_and_a_release_file_arrive ... ignored, downloads from the network
+test addons::tests::the_registry_proxy_value_turns_into_a_proxy_url ... ok
+test addons::tests::versions_compare_as_numbers ... ok
+test addons::tests::who_made_an_addon_defaults_to_rustyfiles ... ok
+test result: FAILED. 30 passed; 1 failed; 1 ignored; 0 measured; 1644 filtered out; finished in 4.19s
+=== test-addons_page ===
+running 13 tests
+test addons_page::tests::a_count_is_short_on_the_row_and_whole_in_the_opened_one ... ok
+test addons_page::tests::a_kept_picture_is_used_until_it_is_old ... ok
+test addons_page::tests::a_logo_is_read_from_an_svg_and_a_broken_file_keeps_the_symbol ... ok
+test addons_page::tests::add_ons_sort_by_downloads_stars_and_name_and_keep_the_lists_order_otherwise ... ok
+test addons_page::tests::every_addon_with_settings_has_a_page_of_its_own ... ok
+test addons_page::tests::every_listed_add_on_locale_has_a_known_code_and_non_empty_texts ... ok
+test addons_page::tests::every_listed_add_on_names_a_logo_and_the_ones_with_settings_have_the_button ... ok
+test addons_page::tests::hyperdrive_has_a_pinned_windows_package_for_each_processor ... ok
+test addons_page::tests::installed_themes_come_first_and_the_applied_one_before_them ... ok
+test addons_page::tests::only_unfinished_downloads_hold_an_update ... ok
+test addons_page::tests::the_add_on_search_finds_by_name_maker_and_what_it_does ... ok
+test addons_page::tests::the_add_on_search_finds_translated_and_english_texts ... ok
+test addons_page::tests::the_theme_search_and_filter_pick_the_right_cards ... ok
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 1663 filtered out; finished in 0.02s
+=== test-i18n ===
+running 7 tests
+test tests::codes_round_trip_and_windows_tags_match ... ok
+test tests::arabic_relative_times_follow_the_number ... ok
+test tests::ids_match_the_tools ... ok
+test tests::en_keys_unique_and_nonempty ... ok
+test i18n_en::tests::no_text_is_listed_twice ... ok
+test tests::every_stored_locale_unpacks_into_its_texts ... ok
+test tests::turkish_is_identity_and_english_translates ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
